@@ -169,6 +169,13 @@ a {
   }
 }
 
+@media (max-width: 56rem) {
+  .site-header {
+    background: var(--hero-bg);
+    backdrop-filter: none;
+  }
+}
+
 .header-inner {
   display: flex;
   align-items: center;
@@ -1113,6 +1120,29 @@ h2 {
   }
 }
 
+@media (prefers-reduced-motion: no-preference) and (max-width: 56rem) {
+  .hero-copy > * {
+    animation-name: mobile-in;
+    animation-duration: 0.55s;
+  }
+
+  .hero-media {
+    animation-name: mobile-in;
+    animation-duration: 0.65s;
+  }
+
+  .hero-badge {
+    animation-duration: 0.45s;
+    animation-delay: 0.7s;
+  }
+
+  .reveal.is-visible {
+    animation-name: mobile-in;
+    animation-duration: 0.5s;
+    animation-delay: min(var(--reveal-delay, 0ms), 140ms);
+  }
+}
+
 @keyframes hero-rise {
   from {
     opacity: 0;
@@ -1188,6 +1218,18 @@ h2 {
     translate: 0 0;
     scale: 1;
     filter: blur(0);
+  }
+}
+
+@keyframes mobile-in {
+  from {
+    opacity: 0;
+    translate: 0 18px;
+  }
+
+  to {
+    opacity: 1;
+    translate: 0 0;
   }
 }
 
