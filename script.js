@@ -78,7 +78,7 @@ if (!reduceMotion.matches && "IntersectionObserver" in window) {
     element.classList.add("reveal");
     const count = (groups.get(element.parentElement) ?? 0) + 1;
     groups.set(element.parentElement, count);
-    element.style.setProperty("--reveal-delay", `${Math.min((count - 1) * 55, 220)}ms`);
+    element.style.setProperty("--reveal-delay", `${Math.min((count - 1) * 70, 280)}ms`);
   }
 
   const observer = new IntersectionObserver(
